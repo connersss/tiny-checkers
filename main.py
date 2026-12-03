@@ -93,7 +93,7 @@ def choose(b,s,q,h):
     if sc>=MATE-50: break
   except Ab: break
   if not scs: break
-  scs.sort(reverse=True);best=scs[0][1];order=[m for _,m in scs]
+  scs.sort(key=lambda t:-t[0]);best=scs[0][1];order=[m for _,m in scs]
   if scs[0][0]>=MATE-50: break
  return best
 def post(p,body):
